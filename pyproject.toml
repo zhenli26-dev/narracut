@@ -1,0 +1,25 @@
+[project]
+name = "narracut"
+version = "0.1.0"
+description = "Narrated short-form documentary pipeline: shot selection, voice-over, captions, dual-orientation render, verification."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = ["pillow>=9.0"]
+
+[project.optional-dependencies]
+tts = ["edge-tts>=6.0"]
+asr = ["faster-whisper>=1.0"]
+scenes = ["scenedetect>=0.6"]
+all = ["edge-tts>=6.0", "faster-whisper>=1.0", "scenedetect>=0.6"]
+
+[project.scripts]
+narracut = "narracut:main"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["narracut"]
+packages = ["lib"]
