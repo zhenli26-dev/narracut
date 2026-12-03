@@ -1,4 +1,4 @@
-# NarraCut
+# NarraCut（叙事剪辑）
 
 **把一文件夹原始素材，做成带旁白、字幕和配乐的短片。**
 
@@ -35,7 +35,7 @@
 ## 快速开始
 
 ```bash
-git clone <this repo>
+git clone https://github.com/zhenli26-dev/narracut.git
 cd narracut
 pip install pillow            # 字幕排版必需
 pip install edge-tts          # 可选：旁白合成
