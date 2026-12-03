@@ -38,7 +38,7 @@ a set of travel shorts — not for a single hand-crafted edit.
 ## Quick start
 
 ```bash
-git clone <this repo>
+git clone https://github.com/zhenli26-dev/narracut.git
 cd narracut
 pip install pillow            # required for captions
 pip install edge-tts          # optional: narration synthesis
