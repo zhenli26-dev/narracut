@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+_demo*/
+_demo_run/
+*.mp4
+*.wav
+work/
+output/
+review/
+_frames/
+_probe/
+_qc/
